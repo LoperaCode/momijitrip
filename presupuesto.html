@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto | Ruta Momiji 2028</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="momiji-container" id="momijiContainer"></div>
+
+    <header class="site-header">
+        <div class="header-content">
+            <h1>Presupuesto del viaje</h1>
+            <p>Organiza los gastos y guarda a mano tus reservas</p>
+        </div>
+        <div class="header-actions">
+            <a class="btn-top-action" href="index.html">← Itinerario</a>
+            <a class="btn-top-action" href="dashboard.html">📒 Mi cuaderno</a>
+            <button id="toggleMomiji" class="btn-top-action" aria-label="Activar o pausar la lluvia de hojas">🍁</button>
+        </div>
+    </header>
+
+    <main class="budget-main">
+        <section class="budget-intro">
+            <p class="dashboard-eyebrow">PLANIFICACIÓN DEL VIAJE</p>
+            <h2>Cada yen, parte de la aventura.</h2>
+            <p>Un espacio para reunir tus estimaciones, gastos y enlaces de reserva. Los importes son manuales; esta página no hace cálculos.</p>
+        </section>
+
+        <section class="budget-summary" aria-label="Resumen del presupuesto">
+            <details class="budget-summary-card">
+                <summary>
+                    <span aria-hidden="true">🎯</span>
+                    <span class="budget-summary-copy">
+                        <span>Presupuesto total</span>
+                        <strong>Pendiente</strong>
+                    </span>
+                    <span class="budget-chevron" aria-hidden="true">⌄</span>
+                </summary>
+                <p class="budget-card-detail">Añade aquí el presupuesto total que hayas calculado.</p>
+            </details>
+            <details class="budget-summary-card">
+                <summary>
+                    <span aria-hidden="true">🧾</span>
+                    <span class="budget-summary-copy">
+                        <span>Gasto estimado</span>
+                        <strong>Pendiente</strong>
+                    </span>
+                    <span class="budget-chevron" aria-hidden="true">⌄</span>
+                </summary>
+                <p class="budget-card-detail">Añade aquí el gasto estimado que hayas calculado.</p>
+            </details>
+            <details class="budget-summary-card">
+                <summary>
+                    <span aria-hidden="true">💴</span>
+                    <span class="budget-summary-copy">
+                        <span>Moneda</span>
+                        <strong>JPY · ¥</strong>
+                    </span>
+                    <span class="budget-chevron" aria-hidden="true">⌄</span>
+                </summary>
+                <p class="budget-card-detail">Introduce los importes en yenes japoneses o cambia la moneda desde el HTML.</p>
+            </details>
+        </section>
+
+
+        <section class="budget-section budget-reservations">
+            <div class="budget-section-heading">
+                <div>
+                    <p class="dashboard-eyebrow">Por categorías</p>
+                    <h2>Reservas y alojamientos</h2>
+                </div>
+            </div>
+            <p class="budget-reservations-intro">Añade aquí enlaces a hoteles, vuelos, coche de alquiler y otras reservas.</p>
+            <div class="budget-link-list">
+                <!-- Duplica una fila para añadir una reserva y cambia el texto y el enlace. -->
+                <details class="budget-link-card">
+                    <summary>
+                        <span class="budget-link-icon" aria-hidden="true">🏨</span>
+                        <span class="budget-link-copy">
+                            <span class="budget-link-title">Alojamiento</span>
+                            <span class="budget-link-subtitle">Hoteles, ryokan y minshuku</span>
+                        </span>
+                        <span class="budget-chevron" aria-hidden="true">⌄</span>
+                    </summary>
+                    <div class="budget-link-detail">
+                        <p>Grupos de cinco días para que la lista sea fácil de recorrer.</p>
+                        <div class="budget-stay-groups">
+                            <!-- En cada fila, cambia el alojamiento y el precio. Para añadir un enlace, sustituye el span final por <a class="budget-stay-link" href="URL">Reserva ↗</a>. -->
+                            <details class="budget-stay-group">
+                                <summary>
+                                    <span>Días 01–05</span>
+                                    <span class="budget-chevron" aria-hidden="true">⌄</span>
+                                </summary>
+                                <div class="budget-stay-list">
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 01</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 02</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 03</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 04</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 05</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                </div>
+                            </details>
+                            <details class="budget-stay-group">
+                                <summary>
+                                    <span>Días 06–10</span>
+                                    <span class="budget-chevron" aria-hidden="true">⌄</span>
+                                </summary>
+                                <div class="budget-stay-list">
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 06</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 07</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 08</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 09</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 10</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                </div>
+                            </details>
+                            <details class="budget-stay-group">
+                                <summary>
+                                    <span>Días 11–15</span>
+                                    <span class="budget-chevron" aria-hidden="true">⌄</span>
+                                </summary>
+                                <div class="budget-stay-list">
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 11</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 12</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 13</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 14</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 15</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                </div>
+                            </details>
+                            <details class="budget-stay-group">
+                                <summary>
+                                    <span>Días 16–20</span>
+                                    <span class="budget-chevron" aria-hidden="true">⌄</span>
+                                </summary>
+                                <div class="budget-stay-list">
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 16</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 17</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 18</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 19</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 20</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
+                                </div>
+                            </details>
+                        </div>
+                    </div>
+                </details>
+                <details class="budget-link-card">
+                    <summary>
+                        <span class="budget-link-icon" aria-hidden="true">🚘</span>
+                        <span class="budget-link-copy">
+                            <span class="budget-link-title">Alquiler de coche</span>
+                            <span class="budget-link-subtitle">Compañía, fechas y recogida</span>
+                        </span>
+                        <span class="budget-chevron" aria-hidden="true">⌄</span>
+                    </summary>
+                    <div class="budget-link-detail">
+                        <p>Añade los detalles de la reserva y el punto de recogida.</p>
+                        <span class="budget-link-placeholder">Enlace por añadir</span>
+                    </div>
+                </details>
+                <details class="budget-link-card">
+                    <summary>
+                        <span class="budget-link-icon" aria-hidden="true">🎫</span>
+                        <span class="budget-link-copy">
+                            <span class="budget-link-title">Vuelos y actividades</span>
+                            <span class="budget-link-subtitle">Billetes, entradas y experiencias</span>
+                        </span>
+                        <span class="budget-chevron" aria-hidden="true">⌄</span>
+                    </summary>
+                    <div class="budget-link-detail">
+                        <p>Guarda aquí el nombre de la reserva o actividad.</p>
+                        <span class="budget-link-placeholder">Enlace por añadir</span>
+                    </div>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Hecho con 💚 por <a href="https://github.com/LoperaCode">LoperaCode</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

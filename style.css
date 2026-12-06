@@ -620,6 +620,258 @@ body {
     text-align: center;
 }
 
+.budget-main {
+    max-width: 1000px;
+    margin: 2rem auto 4rem;
+    padding: 0 1rem;
+}
+
+.budget-intro {
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.budget-intro h2,
+.budget-section-heading h2 {
+    margin: 0.3rem 0;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.5rem;
+}
+
+.budget-intro > p:last-child,
+.budget-reservations-intro {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+.budget-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 2rem;
+}
+
+.budget-summary-card {
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.budget-summary-card summary,
+.budget-link-card summary {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 1.2rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.budget-summary-card summary::-webkit-details-marker,
+.budget-link-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.budget-summary-card summary::marker,
+.budget-link-card summary::marker {
+    content: "";
+}
+
+.budget-summary-card summary:focus-visible,
+.budget-link-card summary:focus-visible {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: -3px;
+}
+
+.budget-summary-card summary > span:first-child {
+    font-size: 1.6rem;
+}
+
+.budget-summary-copy,
+.budget-link-copy {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.budget-summary-copy > span,
+.budget-link-subtitle {
+    color: var(--text-muted);
+    font-size: 0.82rem;
+}
+
+.budget-summary-copy strong {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.15rem;
+}
+
+.budget-chevron {
+    color: var(--primary-red);
+    font-size: 1.2rem;
+    transition: transform 0.2s ease;
+}
+
+.budget-summary-card[open] .budget-chevron,
+.budget-link-card[open] .budget-chevron {
+    transform: rotate(180deg);
+}
+
+.budget-card-detail {
+    padding: 0 1.2rem 1.2rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.budget-section {
+    margin-top: 2rem;
+}
+
+.budget-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.budget-reservations {
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.budget-reservations-intro {
+    margin: -0.5rem 0 1rem;
+}
+
+.budget-link-list {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.budget-link-card {
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: #FFFDF9;
+}
+
+.budget-link-icon {
+    font-size: 1.4rem;
+}
+
+.budget-link-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.budget-link-detail {
+    padding: 0 1.2rem 1.2rem 3.8rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.budget-link-detail p {
+    margin-bottom: 0.4rem;
+}
+
+.budget-link-detail a,
+.budget-link-placeholder {
+    color: var(--primary-red);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.budget-link-placeholder {
+    display: inline-block;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.budget-stay-groups {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 0.9rem;
+}
+
+.budget-stay-group {
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    background: white;
+}
+
+.budget-stay-group > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.7rem 0.9rem;
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+}
+
+.budget-stay-group > summary::-webkit-details-marker {
+    display: none;
+}
+
+.budget-stay-group > summary::marker {
+    content: "";
+}
+
+.budget-stay-group > summary:focus-visible {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: -3px;
+}
+
+.budget-stay-list {
+    padding: 0 0.8rem 0.8rem;
+}
+
+.budget-stay-row {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.7rem 0.2rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.82rem;
+}
+
+.budget-stay-day {
+    color: var(--primary-red);
+    font-weight: 700;
+}
+
+.budget-stay-name {
+    min-width: 0;
+}
+
+.budget-stay-price {
+    white-space: nowrap;
+}
+
+.budget-stay-link {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    white-space: nowrap;
+}
+
+.budget-stay-link[href] {
+    color: var(--primary-red);
+    font-weight: 700;
+    text-decoration: none;
+}
+
 /* Misiones y Sellos Hanko */
 .missions-section {
     border-top: 1px dashed var(--border-color);
@@ -882,5 +1134,23 @@ body {
 
     .dashboard-stats {
         grid-template-columns: 1fr;
+    }
+
+    .budget-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .budget-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .budget-stay-row {
+        grid-template-columns: 3.8rem minmax(0, 1fr) auto;
+        gap: 0.45rem;
+    }
+
+    .budget-stay-link {
+        grid-column: 2 / -1;
     }
 }
