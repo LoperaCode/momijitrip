@@ -75,7 +75,7 @@
             </div>
             <p class="budget-reservations-intro">Añade aquí enlaces a hoteles, vuelos, coche de alquiler y otras reservas.</p>
             <div class="budget-link-list">
-                <!-- Duplica una fila para añadir una reserva y cambia el texto y el enlace. -->
+                <!-- La lista de alojamientos se mantiene en el array alojamientos de presupuesto.js. -->
                 <details class="budget-link-card">
                     <summary>
                         <span class="budget-link-icon" aria-hidden="true">🏨</span>
@@ -86,60 +86,35 @@
                         <span class="budget-chevron" aria-hidden="true">⌄</span>
                     </summary>
                     <div class="budget-link-detail">
-                        <p>Grupos de cinco días para que la lista sea fácil de recorrer.</p>
                         <div class="budget-stay-groups">
-                            <!-- En cada fila, cambia el alojamiento y el precio. Para añadir un enlace, sustituye el span final por <a class="budget-stay-link" href="URL">Reserva ↗</a>. -->
+                            <!-- Los alojamientos, precios y enlaces se editan en el array alojamientos de presupuesto.js. -->
                             <details class="budget-stay-group">
                                 <summary>
                                     <span>Días 01–05</span>
                                     <span class="budget-chevron" aria-hidden="true">⌄</span>
                                 </summary>
-                                <div class="budget-stay-list">
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 01</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 02</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 03</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 04</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 05</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                </div>
+                                <div class="budget-stay-list" data-stay-start="1" data-stay-end="5"></div>
                             </details>
                             <details class="budget-stay-group">
                                 <summary>
                                     <span>Días 06–10</span>
                                     <span class="budget-chevron" aria-hidden="true">⌄</span>
                                 </summary>
-                                <div class="budget-stay-list">
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 06</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 07</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 08</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 09</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 10</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                </div>
+                                <div class="budget-stay-list" data-stay-start="6" data-stay-end="10"></div>
                             </details>
                             <details class="budget-stay-group">
                                 <summary>
                                     <span>Días 11–15</span>
                                     <span class="budget-chevron" aria-hidden="true">⌄</span>
                                 </summary>
-                                <div class="budget-stay-list">
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 11</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 12</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 13</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 14</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 15</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                </div>
+                                <div class="budget-stay-list" data-stay-start="11" data-stay-end="15"></div>
                             </details>
                             <details class="budget-stay-group">
                                 <summary>
                                     <span>Días 16–20</span>
                                     <span class="budget-chevron" aria-hidden="true">⌄</span>
                                 </summary>
-                                <div class="budget-stay-list">
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 16</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 17</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 18</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 19</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                    <div class="budget-stay-row"><span class="budget-stay-day">Día 20</span><span class="budget-stay-name">Alojamiento por añadir</span><strong class="budget-stay-price">Precio pendiente</strong><span class="budget-stay-link">Enlace por añadir</span></div>
-                                </div>
+                                <div class="budget-stay-list" data-stay-start="16" data-stay-end="20"></div>
                             </details>
                         </div>
                     </div>
@@ -180,5 +155,6 @@
         <p>Hecho con 💚 por <a href="https://github.com/LoperaCode">LoperaCode</a></p>
     </footer>
     <script src="script.js"></script>
+    <script src="presupuesto.js"></script>
 </body>
 </html>

@@ -839,12 +839,18 @@ body {
 
 .budget-stay-row {
     display: grid;
-    grid-template-columns: 4.5rem minmax(0, 1fr) auto auto;
+    grid-template-columns: 5.2rem minmax(0, 1fr) auto auto;
     align-items: center;
     gap: 0.75rem;
     padding: 0.7rem 0.2rem;
     border-top: 1px solid var(--border-color);
     font-size: 0.82rem;
+}
+
+.budget-stay-info {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
 }
 
 .budget-stay-day {
@@ -854,6 +860,13 @@ body {
 
 .budget-stay-name {
     min-width: 0;
+    font-weight: 600;
+}
+
+.budget-stay-location,
+.budget-stay-detail {
+    color: var(--text-muted);
+    font-size: 0.76rem;
 }
 
 .budget-stay-price {
@@ -870,6 +883,11 @@ body {
     color: var(--primary-red);
     font-weight: 700;
     text-decoration: none;
+}
+
+.budget-stay-detail {
+    grid-column: 2 / -1;
+    margin-top: -0.3rem;
 }
 
 /* Misiones y Sellos Hanko */
@@ -1146,11 +1164,15 @@ body {
     }
 
     .budget-stay-row {
-        grid-template-columns: 3.8rem minmax(0, 1fr) auto;
+        grid-template-columns: 4.3rem minmax(0, 1fr) auto;
         gap: 0.45rem;
     }
 
     .budget-stay-link {
+        grid-column: 2;
+    }
+
+    .budget-stay-detail {
         grid-column: 2 / -1;
     }
 }
