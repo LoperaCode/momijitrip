@@ -4,259 +4,259 @@ const viajeData = [
         day: 1,
         title: "Nagasaki: La Puerta al Mundo",
         location: "Nagasaki",
-        story: "Nagasaki fue durante siglos el único puerto abierto al comercio exterior durante el periodo de aislamiento nacional (Sakoku). Su mezcla única de arquitectura europea, templos chinos e historia cristiana la convierten en un inicio de viaje fascinante.",
-        sleep: "Alojamiento en el centro de Nagasaki.",
+        story: "Tu aventura comienza en Nagasaki: recorre las callejuelas que descienden hacia el puerto, entre barrios históricos e influencias de otros mundos. Al caer la tarde, busca las primeras vistas de la bahía.",
+        sleep: "APA Hotel Nagasaki.",
         missions: [
-            "Crisol de culturas. Probar el Champon, el plato de fideos local nacido de la influencia china en el puerto.",
-            "Cruce de caminos. Pasear por el puente de piedra Meganebashi y buscar la piedra con forma de corazón oculta en el muro.",
-            "Noche en la bahía. Subir al mirador del Monte Inasa para contemplar una de las mejores vistas nocturnas de Japón."
+            "Crisol de culturas. Probar el champon, el plato de fideos local nacido de la influencia china en el puerto.",
+            "Cruce de caminos. Pasear por el puente de piedra Meganebashi y buscar la piedra con forma de corazón.",
+            "Noche en la bahía. Si queda tiempo, subir al mirador del monte Inasa para ver la ciudad iluminada."
         ]
     },
     {
         id: "kumamoto",
         day: 2,
-        title: "Rumbo a Kumamoto: Tierras Volcánicas",
-        location: "Ruta Nagasaki - Kumamoto",
-        story: "El trayecto en carretera desde Nagasaki te adentra en el corazón de Kyushu, cruzando paisajes cambiantes hasta llegar a una de las ciudades más imponentes de la isla. Kumamoto gira en torno a su majestuoso castillo y combina a la perfección la energía urbana con la cercanía a la naturaleza del monte Aso.",
-        sleep: "Hotel en Kumamoto.",
+        title: "Rumbo a Kumamoto",
+        location: "Nagasaki → Kumamoto",
+        story: "Deja Nagasaki y pon rumbo a Kumamoto: hoy la carretera te lleva al corazón de Kyushu. Al llegar, cambia el volante por un paseo entre las murallas del castillo y los sabores locales.",
+        sleep: "New Gaea Ekimae.",
         missions: [
-            "El dulce samurái. Probar el Ikinari Dango, dulce típico de Kumamoto hecho con rodajas de boniato y judías rojas.",
-            "Titán de piedra. Contemplar las imponentes murallas restauradas del castillo de Kumamoto al llegar por la tarde.",
-            "El oso más famoso. Encontrar una estatua o cartel oficial de Kumamon, la icónica mascota de la prefectura."
-        ]
-    },
-    {
-        id: "kumamoto",
-        day: 3,
-        title: "Kumamoto: La Búsqueda de los Mugiwara",
-        location: "Kumamoto",
-        story: "Kumamoto es la tierra natal de Eiichiro Oda, creador de One Piece. Tras los devastadores terremotos de 2016, se instalaron estatuas de bronce de toda la tripulación del Sombrero de Paja repartidas por la prefectura como símbolo de reconstrucción y esperanza.",
-        sleep: "Hotel en Kumamoto.",
-        missions: [
-            "El capitán. Encontrar la estatua de bronce de Monkey D. Luffy frente al edificio del Gobierno Prefectural de Kumamoto.",
-            "Caza de la tripulación. Localizar al menos a otros tres miembros de los Mugiwara repartidos por los parques y pueblos cercanos.",
-            "Banquete pirata. Degustar el auténtico Kumamoto Ramen, caracterizado por su caldo de cerdo tonkotsu con ajo tostado negro."
+            "Titán de piedra. Visitar el castillo de Kumamoto y conocer su historia y restauración.",
+            "El oso más famoso. Encontrar una estatua o una referencia a Kumamon por la ciudad.",
+            "Dulce local. Probar el Ikinari Dango, preparado con boniato y pasta dulce de judías."
         ]
     },
     {
         id: "kagoshima",
-        day: 4,
-        title: "Kagoshima: Volcanes, Cascadas e Historia Satsuma",
-        location: "Ruta Kumamoto - Kagoshima",
-        story: "Una ruta hacia el extremo sur llena de túneles ferroviarios ocultos en la selva, arte al aire libre y cascadas humeantes. La jornada culmina frente al imponente volcán activo Sakurajima en la histórica tierra de los samuráis de Satsuma.",
-        sleep: "Alojamiento en Kagoshima.",
+        day: 3,
+        title: "Kagoshima: Satsuma y Sakurajima",
+        location: "Kumamoto → Kagoshima",
+        story: "Sigue hacia el sur hasta Kagoshima, con Sakurajima asomando al otro lado de la bahía. Reserva un momento para Sengan-en y saborea el carácter de la antigua Satsuma.",
+        sleep: "Hotel Livemax Kagoshima. La reserva incluye la noche 3, custodia de equipaje durante la noche 4 y la noche 5.",
         missions: [
-            "El secreto del riel. Explorar los arcos geométricos del Hakkaku Tunnel engullidos por la vegetación.",
-            "Banquete de la Prefectura. Comer el legendario kurobuta (cerdo negro de Kagoshima) en un restaurante local.",
-            "Guerreros de Satsuma. Visitar el parque Shiroyama al atardecer y brindar en un izakaya del barrio de Tenmonkan."
+            "Jardín de los Shimadzu. Recorrer Sengan-en y conocer la historia de la familia que gobernó Satsuma.",
+            "Vista volcánica. Contemplar Sakurajima desde un mirador de la ciudad o desde la bahía.",
+            "Sabor de Kagoshima. Probar el kurobuta, el cerdo negro característico de la prefectura."
         ]
     },
     {
         id: "yakushima",
-        day: 5,
-        title: "Yakushima: El Bosque Encantado de Mononoke",
-        location: "Isla de Yakushima",
-        story: "Declarada Patrimonio de la Humanidad, esta isla mística inspiró los paisajes de La Princesa Mononoke de Studio Ghibli. Sus bosques de cedros milenarios (yakusugi) envueltos en bruma y musgo verde brillante ofrecen una experiencia espiritual única.",
-        sleep: "Minshuku tradicional de madera en Yakushima.",
+        day: 4,
+        title: "Yakushima: El Bosque Encantado",
+        location: "Yakushima",
+        story: "Desde Kagoshima, embarca rumbo a Yakushima: el asfalto da paso a senderos entre cedros gigantes, musgo y niebla. Elige una caminata que encaje con el ferry y las condiciones del día.",
+        sleep: "Daichan House.",
         missions: [
-            "Espíritus del bosque. Recorrer la ruta de senderismo de Shiratani Unsuikyo (Mononoke Hime forest).",
-            "Selfie con el abuelo. Fotografiar un cedro Yakusugi de más de 1.000 años de antigüedad.",
-            "Elixir de la isla. Probar el shochu local Mitake acompañado de pescado volador frito (tobiuo)."
+            "Espíritus del bosque. Explorar Shiratani Unsuikyo, si el tiempo y las condiciones de la ruta lo permiten.",
+            "Gigantes milenarios. Observar los cedros yakusugi y aprender sobre la naturaleza protegida de la isla.",
+            "Sabor isleño. Probar el pescado volador (tobiuo) o el shochu local."
         ]
     },
     {
-        id: "aoshima",
-        day: 6,
-        title: "Aoshima y Takachiho: Mitos y Leyendas",
-        location: "Ruta Sur - Miyazaki - Beppu",
-        story: "Recorriendo la costa de Miyazaki hacia el norte, el paisaje se llena de mitología sintoísta. Desde la pequeña isla sagrada de Aoshima rodeada de formaciones rocosas únicas hasta las gargantas sagradas donde la diosa del sol Amaterasu se ocultó en una cueva.",
-        sleep: "Ryokan u hotel con onsen en Beppu / Oita.",
+        id: "kagoshima",
+        day: 5,
+        title: "Regreso a Kagoshima",
+        location: "Yakushima → Kagoshima",
+        story: "Despídete de los bosques de Yakushima y vuelve en ferry a Kagoshima. Recupera el coche y el equipaje, y deja que el resto de la jornada siga el ritmo de la travesía.",
+        sleep: "Hotel Livemax Kagoshima.",
         missions: [
-            "La lavadora del ogro. Cruzar el puente hacia la isla de Aoshima y observar las formaciones rocosas Oni no Sentakuita.",
-            "La cueva de la diosa. Visitar el santuario Amanoiwato en Takachiho y apilar piedras en el río de la cueva Amano Yasukawara.",
-            "Pollo legendario. Probar el Chicken Nanban, plato estrella de Miyazaki con salsa tártara casera."
+            "Regreso al puerto. Dejar margen para el ferry y recoger el equipaje guardado en Kagoshima.",
+            "Paseo tranquilo. Recorrer Tenmonkan o el paseo marítimo si queda tiempo.",
+            "Cena local. Probar otra especialidad de la prefectura antes de continuar la ruta."
         ]
     },
     {
         id: "beppu",
+        day: 6,
+        title: "Beppu: Aguas Termales y Paisajes Volcánicos",
+        location: "Kagoshima → Beppu",
+        story: "Pon rumbo al norte, de Kagoshima a Beppu, y siente cómo cambia el paisaje mientras atraviesas Kyushu. Al final te esperan las aguas termales y el vapor que envuelve la ciudad.",
+        sleep: "Onsenyado Hamayu.",
+        missions: [
+            "Llegada a Beppu. Pasear por la ciudad y reconocer sus fuentes termales.",
+            "Un baño reparador. Disfrutar de un onsen siguiendo las normas locales.",
+            "Cocina geotérmica. Probar un plato preparado al vapor de las aguas termales, si está disponible."
+        ]
+    },
+    {
+        id: "hofu",
         day: 7,
-        title: "Beppu: El Vapor de los Siete Infiernos",
-        location: "Beppu - Kitakyushu",
-        story: "Beppu es la capital termal de Japón, una ciudad donde columnas de vapor blanco brotan constantemente de las alcantarillas y montañas. Sus famosos Jigoku (infiernos) son estanques volcánicos hirvientes de colores surrealistas que van del azul cobalto al rojo sangre.",
-        sleep: "Hotel en Kitakyushu.",
+        title: "De Beppu a Hofu",
+        location: "Beppu → Hofu",
+        story: "Empieza entre los vapores de Beppu y continúa hasta Hofu, en Yamaguchi: combina una última visita a los jigoku con un nuevo tramo de carretera. Al llegar, descubre Hofu Tenmangu y el ambiente tranquilo de la ciudad.",
+        sleep: "APA Yamaguchi Hofu.",
         missions: [
-            "Turismo infernal. Visitar el Umi Jigoku (infierno del mar azul) y el Chinoike Jigoku (infierno del estanque de sangre).",
-            "Cocina geotérmica. Probar los Jigoku Mushi Purin (flanes) o huevos cocidos directamente al vapor natural de las aguas termales.",
-            "Frontera de islas. Llegar a Kitakyushu y contemplar el estrecho de Kanmon que separa Kyushu de Honshu."
-        ]
-    },
-    {
-        id: "miyajima",
-        day: 8,
-        title: "Miyajima: La Isla donde Conviven Dioses y Ciervos",
-        location: "Isla de Miyajima (Itsukushima)",
-        story: "Dejando el coche en tierra firme, el ferry cruza hacia una de las tres vistas más famosas de Japón. Miyajima es una isla sagrada presidida por su icónico torii flotante rojo y coronada por el monte Misen, envuelto en leyendas budistas.",
-        sleep: "Alojamiento tradicional en la isla de Miyajima.",
-        missions: [
-            "En la cima sagrada. Subir hasta la cumbre del Monte Misen para obtener vistas panorámicas del Mar Interior de Seto.",
-            "La hoja de arce. Probar un Momiji Manju recién horneado (pastelito con forma de hoja de arce relleno).",
-            "Marea nocturna. Ver iluminado el Gran Torii flotante del santuario Itsukushima cuando cae la noche y se van los turistas."
-        ]
-    },
-    {
-        id: "hiroshima",
-        day: 9,
-        title: "Hiroshima: Memoria, Resiliencia y Saltos entre Islas",
-        location: "Hiroshima - Ruta Shimanami Kaido - Matsuyama",
-        story: "Hiroshima es un monumento vivo a la paz y la superación humana. Tras recorrer su conmovedor Parque Memorial, la ruta cruza el Mar Interior de Seto por los espectaculares puentes de la ruta Shimanami Kaido para aterrizar en la isla de Shikoku.",
-        sleep: "Hotel en Matsuyama.",
-        missions: [
-            "Símbolo de paz. Visitar la Cúpula de la Bomba Atómica y el Museo Memorial de la Paz de Hiroshima.",
-            "El festín en capas. Comer un auténtico Okonomiyaki estilo Hiroshima (preparado con fideos yakisoba en su interior).",
-            "El baño de Chihiro. Contemplar el histórico edificio de madera de Dogo Onsen en Matsuyama al llegar por la tarde."
+            "Colores de Beppu. Visitar algunos de los estanques termales de Jigoku Meguri.",
+            "Santuario de Hofu. Conocer Hofu Tenmangu, uno de los santuarios Tenmangu más antiguos de Japón.",
+            "Pausa de carretera. Probar algún producto local de Yamaguchi durante el trayecto."
         ]
     },
     {
         id: "matsuyama",
-        day: 10,
-        title: "Matsuyama a Kochi: El Corazón Salvaje de Shikoku",
-        location: "Matsuyama - Kochi",
-        story: "Desde una de las pocas fortalezas originales que quedan en Japón en lo alto de Matsuyama, la carretera atraviesa las montañas de Shikoku hasta la costa del Pacífico. Kochi es tierra de espíritu rebelde, hogar del héroe samurái Sakamoto Ryoma.",
-        sleep: "Alojamiento en Kochi.",
+        day: 8,
+        title: "Matsuyama: Castillo y Dogo Onsen",
+        location: "Hofu → Matsuyama",
+        story: "Deja Hofu y avanza hasta Matsuyama, cruzando hacia Shikoku según la ruta que elijas. Termina el día entre la historia del castillo y las aguas de Dogo Onsen.",
+        sleep: "Fujiya.",
         missions: [
-            "Castillo original. Subir al castillo de Matsuyama y admirar una de las doce torres originales del periodo Edo.",
-            "Fuego y bonito. Probar el Katsuo no Tataki (bonito sellado al fuego con paja) en el bullicioso mercado de Hirome.",
-            "Cítrico local. Refrescarse con una bebida o dulce elaborado con Yuzu, el cítrico estrella de la prefectura de Kochi."
+            "Castillo original. Subir al castillo de Matsuyama y visitar su torre principal.",
+            "Baño histórico. Conocer Dogo Onsen y elegir una modalidad de entrada disponible ese día.",
+            "Dulce de la ciudad. Probar un botchan dango, típico de Matsuyama."
         ]
     },
     {
         id: "kochi",
-        day: 11,
-        title: "Kochi a Tokushima: Gargantas y Remolinos",
-        location: "Kochi - Tokushima",
-        story: "Un viaje hacia el este de Shikoku rodeado de valles escarpados, ríos color esmeralda y puentes colgantes hechos de lianas en el valle de Iya. Tokushima espera en la costa con su tradición de danza folclórica y fenómenos marinos únicos.",
-        sleep: "Hotel en Tokushima.",
+        day: 9,
+        title: "Kochi: El Corazón de Shikoku",
+        location: "Matsuyama → Kochi",
+        story: "Cruza el interior montañoso de Shikoku rumbo a Kochi, donde la costa y la cultura del bonito marcan otro capítulo de la ruta. Al llegar, piérdete entre el castillo y el bullicio del mercado Hirome.",
+        sleep: "APA Kochi.",
         missions: [
-            "Cruzar el abismo. Atravesar el puente colgante de lianas Kazurabashi en el remoto valle de Iya.",
-            "Ramen oscuro. Probar el Tokushima Ramen, famoso por su caldo oscuro de salsa de soja, cerdo dulce y huevo crudo.",
-            "Espíritu festivo. Descubrir la historia del Awa Odori, el festival de danza tradicional más famoso de la región."
+            "Castillo de Kochi. Recorrer el castillo y sus alrededores.",
+            "Fuego y bonito. Probar el katsuo no tataki, bonito sellado tradicionalmente con paja.",
+            "Mercado de Hirome. Explorar sus puestos y elegir algo de la gastronomía local."
         ]
     },
     {
         id: "tokushima",
-        day: 12,
-        title: "La Gran Travesía hacia la Antigua Capital",
-        location: "Tokushima - Puente Akashi Kaikyo - Kioto",
-        story: "Jornada épica al volante cruzando la isla de Awaji y el monumental puente colgante Akashi Kaikyo para regresar a Honshu. El destino final es Kioto, el alma cultural e histórica de Japón, hogar de miles de templos y tradiciones milenarias.",
-        sleep: "Hotel o machiya en Kioto.",
+        day: 10,
+        title: "Tokushima: La Ciudad del Awa Odori",
+        location: "Kochi → Tokushima",
+        story: "Pon rumbo al este de Shikoku hasta Tokushima. Tras la carretera, descubre el ritmo del Awa Odori y prueba la cocina local antes de descansar.",
+        sleep: "AWA Hotel Business & Budget.",
         missions: [
-            "Gigante de acero. Cruzar el puente Akashi Kaikyo, uno de los puentes colgantes más largos del mundo.",
-            "Primer contacto imperial. Pasear al anochecer por los callejones iluminados con farolillos de Pontocho o Gion.",
-            "Cena de bienvenida. Probar unas brochetas yakitori o un bol de ramen caliente en el centro de Kioto."
+            "Awa Odori. Descubrir la historia de la danza tradicional en su museo.",
+            "Ramen de Tokushima. Probar su caldo oscuro con cerdo y huevo.",
+            "Paseo urbano. Recorrer el centro y las orillas del río al final del día."
+        ]
+    },
+    {
+        id: "tokushima",
+        day: 11,
+        title: "Valle de Iya: Puentes y Montañas",
+        location: "Excursión desde Tokushima",
+        story: "Hoy cambias la ciudad por las montañas del valle de Iya: cruza Kazurabashi y déjate acompañar por ríos y gargantas. Vuelve a dormir a Tokushima, calculando bien el tiempo de la ruta.",
+        sleep: "Business Hotel Minshuku Minato.",
+        missions: [
+            "Puente de lianas. Cruzar Kazurabashi con cuidado y respetar las indicaciones del lugar.",
+            "Paisaje de montaña. Disfrutar de los miradores y caminos accesibles según el tiempo disponible.",
+            "Regreso a Tokushima. Salir con margen para volver antes del anochecer."
         ]
     },
     {
         id: "kioto",
+        day: 12,
+        title: "Rumbo a Kioto",
+        location: "Tokushima → Kioto",
+        story: "Despídete de Shikoku y cruza hacia Kioto, atravesando puentes y paisajes del mar Interior de Seto. Al llegar, deja el coche y estrena la antigua capital con un paseo al atardecer.",
+        sleep: "Ebisu Ryokan.",
+        missions: [
+            "Cruce entre islas. Disfrutar del paisaje durante el trayecto hacia Kioto.",
+            "Primer paseo. Recorrer una zona cercana al alojamiento sin sobrecargar el día.",
+            "Cena de bienvenida. Probar una especialidad de Kioto o una comida sencilla de temporada."
+        ]
+    },
+    {
+        id: "maizuru",
         day: 13,
-        title: "Kioto: Templos de Madera y Santuarios Infinitos",
-        location: "Kioto",
-        story: "Kioto condensa más de mil años de historia imperial en sus barrios preservados y templos Patrimonio de la Humanidad. Desde la terraza de madera suspendida de Kiyomizudera hasta los bosques de puertas bermellones de Fushimi Inari, cada rincón respira tradición.",
-        sleep: "Hotel o machiya en Kioto.",
+        title: "Maizuru: Puerto y Memoria",
+        location: "Kioto → Maizuru",
+        story: "Deja atrás los templos de Kioto y pon rumbo a la costa de Maizuru. Te esperan el aire del mar de Japón, el puerto y los almacenes de ladrillo rojo.",
+        sleep: "Gateway Maizuru.",
         missions: [
-            "Balcón sobre el bosque. Contemplar las vistas de la ciudad desde la terraza de madera sin clavos del templo Kiyomizudera.",
-            "Pasillo bermellón. Caminar bajo los miles de torii rojos del santuario Fushimi Inari Taisha.",
-            "Oro verde. Degustar un helado o dulce tradicional elaborado con té Matcha puro de Uji en las calles de Higashiyama."
+            "Ladrillo rojo. Visitar el parque de almacenes de Maizuru y sus exposiciones, si están abiertas.",
+            "Ciudad portuaria. Pasear por el puerto y conocer su relación con el mar.",
+            "Producto local. Probar pescado o marisco de la zona."
         ]
     },
     {
-        id: "nagoya",
+        id: "toyooka",
         day: 14,
-        title: "Nagoya: El Imperio de los Unificadores",
-        location: "Kioto - Nagoya",
-        story: "Centro industrial y corazón histórico de los grandes señores de la guerra que unificaron Japón (Oda Nobunaga, Toyotomi Hideyoshi y Tokugawa Ieyasu). Nagoya destaca también por tener una de las gastronomías locales más potentes y contundentes del país (Nagoya Meshi).",
-        sleep: "Hotel en Nagoya.",
+        title: "Toyooka y Kinosaki Onsen",
+        location: "Maizuru → Toyooka",
+        story: "Continúa hasta Toyooka y acércate a Kinosaki Onsen si el horario lo permite. Cambia carretera por calles termales y descubre la naturaleza de esta región.",
+        sleep: "Hotel Livemax Toyooka.",
         missions: [
-            "Shachihoko dorados. Visitar el castillo de Nagoya y buscar las míticas carpas con cabeza de tigre que coronan su tejado.",
-            "El ritual de la anguila. Comer Hitsumabushi (anguila a la parrilla sobre arroz) siguiendo sus tres pasos tradicionales.",
-            "Alitas legendarias. Probar las Tebasaki, las famosas alitas de pollo fritas con salsa dulce y pimienta típicas de la ciudad."
+            "Paseo termal. Si encaja en el horario, visitar Kinosaki Onsen y recorrer sus calles.",
+            "Cigüeñas de Toyooka. Descubrir los esfuerzos locales para proteger la cigüeña oriental.",
+            "Descanso. Reservar tiempo para recuperarse antes de continuar hacia la región de San'in."
         ]
     },
     {
-        id: "tottori",
+        id: "matsue",
         day: 15,
-        title: "Tottori: El Desierto Frente al Mar de Japón",
-        location: "Nagoya - Tottori",
-        story: "Cruzando hacia la costa norte del Mar de Japón, el paisaje sorprende con las Dunas de Tottori, una extensión de arena moldeada por el viento junto al océano que parece sacada de otro continente. Una parada insólita y fotogénica en la ruta.",
-        sleep: "Alojamiento en Tottori.",
+        title: "Tottori y Matsue",
+        location: "Toyooka → Tottori → Matsue",
+        story: "En camino a Matsue, haz una parada en Tottori para caminar sobre las dunas frente al mar y visitar el Museo de la Arena. Después, sigue hacia Matsue y la región de San'in.",
+        sleep: "Matsue Universal Hotel.",
         missions: [
-            "Espejismo costero. Subir la gran duna de arena de Tottori para ver el contraste entre el desierto y el Mar de Japón.",
-            "Museo de arena. Visitar el Museo de la Arena para admirar esculturas monumentales hechas únicamente con agua y arena.",
-            "La fruta real. Probar una pera Nijisseiki (pera asiática local) o un helado elaborado con ella."
+            "Dunas frente al mar. Pasear por las dunas de Tottori y disfrutar del paisaje costero.",
+            "Museo de la Arena. Visitar sus esculturas, si está abierto.",
+            "Llegada a Matsue. Dar un primer paseo por la ciudad al terminar el trayecto."
         ]
     },
     {
-        id: "hamada",
+        id: "kitakyushu",
         day: 16,
-        title: "Hamada: La Costa Salvaje de San'in",
-        location: "Tottori - Hamada (Prefectura de Shimane)",
-        story: "Siguiendo la escarpada y menos transitada costa de la región de San'in, la ruta pasa por tierras llenas de santuarios antiguos hasta llegar a Hamada. Es una zona pesquera tranquila famosa por su tradición teatral Kagura y sus formaciones rocosas costeras.",
-        sleep: "Alojamiento junto a la costa en Hamada.",
+        title: "Kitakyushu: Castillo y Puerto",
+        location: "Matsue → Kitakyushu",
+        story: "Hoy te espera un largo trayecto desde Matsue hasta Kitakyushu: sal con tiempo, elige las pausas con calma y disfruta cómo la ruta te devuelve a Kyushu. Al llegar, explora Kokura o descansa.",
+        sleep: "Hotel Livemax Kokura Ekimae.",
         missions: [
-            "Piso de piedra. Caminar por la plataforma rocosa de Iwami Tatamigaura, formada por antiguos sedimentos marinos.",
-            "Tesoro del puerto. Probar el Nodoguro (besugo de garganta negra), considerado uno de los pescados más exquisitos de Japón.",
-            "Danza de dioses. Buscar referencias o máscaras del Iwami Kagura, el teatro tradicional de danzas mitológicas de la zona."
+            "Kokura. Recorrer el centro de la ciudad y conocer el entorno del castillo.",
+            "Mojiko Retro. Si el horario y el trayecto lo permiten, visitar el distrito portuario histórico.",
+            "Descanso. Prepararse para las dos noches siguientes en Fukuoka."
         ]
     },
     {
         id: "fukuoka",
         day: 17,
-        title: "Fukuoka: Regreso a Kyushu y Cultura Yatai",
-        location: "Hamada - Fukuoka",
-        story: "Cruzando de vuelta a la isla de Kyushu, Fukuoka recibe al viajero como la metrópoli más vibrante y joven del sur. Famosa por su ambiente relajado, su cercanía al mar y sus icónicos puestos callejeros nocturnos (yatai) a orillas del río.",
-        sleep: "Hotel en Fukuoka.",
+        title: "Fukuoka: Hakata y los Yatai",
+        location: "Kitakyushu → Fukuoka",
+        story: "Deja Kitakyushu y recorre el tramo hasta Fukuoka. Una vez instalado, sumérgete en Hakata: templos, calles vivas y una cena en los yatai.",
+        sleep: "Hotel New Gaea Yakuin.",
         missions: [
-            "Cena a pie de calle. Sentarse en un puesto callejero Yatai en la zona de Nakasu para cenar hombro con hombro con locales.",
-            "El origen del Tonkotsu. Probar el Hakata Ramen de fideos finos y pedir un 'Kaedama' (ración extra de fideos para el caldo sobrante).",
-            "Huevas picantes. Degustar el Mentaiko (huevas de abadejo marinadas en chile), el ingrediente estrella de Fukuoka."
+            "Hakata ramen. Probar el ramen tonkotsu y, si apetece, pedir una ración extra de fideos.",
+            "Templos urbanos. Visitar alguno de los templos del centro, como Tochoji.",
+            "Cena en un yatai. Acercarse a los puestos callejeros y probar una especialidad local."
         ]
     },
     {
-        id: "nagasaki",
+        id: "fukuoka",
         day: 18,
-        title: "De Vuelta a Nagasaki: Cerrando el Círculo",
-        location: "Fukuoka - Nagasaki",
-        story: "El viaje en carretera completa su gran bucle regresando a la ciudad donde todo empezó. Con otra perspectiva tras haber recorrido tres islas, Nagasaki ofrece el escenario perfecto para bajar el ritmo y explorar los rincones pendientes de su bahía.",
-        sleep: "Alojamiento en Nagasaki.",
+        title: "Fukuoka: Una Segunda Jornada",
+        location: "Fukuoka",
+        story: "Tienes un día más en Fukuoka: úsalo para descubrir a tu ritmo sus museos, miradores y barrios, o aventurarte en una excursión cercana. Guarda la noche para despedirte de la cocina local.",
+        sleep: "Hotel New Gaea Yakuin.",
         missions: [
-            "El legado holandés. Recorrer Dejima, la isla artificial que funcionó como único puesto comercial occidental durante siglos.",
-            "Bizcocho imperial. Comprar y probar un auténtico Castella, el bizcocho esponjoso introducido por los comerciantes portugueses.",
-            "Brindis de ruta. Celebrar el cierre del bucle en carretera con una cena tranquila frente al puerto."
+            "Vistas de la bahía. Subir a la Torre de Fukuoka si el tiempo acompaña.",
+            "Arte y cultura. Visitar una exposición o museo de la ciudad.",
+            "Última noche en Fukuoka. Disfrutar de una cena tranquila antes del regreso a Nagasaki."
         ]
     },
     {
         id: "nagasaki",
         day: 19,
-        title: "Nagasaki: Últimos Secretos de la Ciudad",
-        location: "Nagasaki",
-        story: "Último día completo para saborear sin prisas la atmósfera única de Nagasaki, subir por sus colinas llenas de mansiones occidentales históricas y descubrir las cicatrices y esperanzas de su historia moderna.",
-        sleep: "Alojamiento en Nagasaki.",
+        title: "Regreso a Nagasaki",
+        location: "Fukuoka → Nagasaki",
+        story: "Vuelve desde Fukuoka a Nagasaki y siente cómo el viaje cierra el círculo en la ciudad donde empezó. Al llegar, pasea por el puerto o regresa a un rincón que quieras recordar.",
+        sleep: "APA Hotel Nagasaki Dejima.",
         missions: [
-            "Colina con vistas. Visitar el Jardín Glover y contemplar las históricas casas de estilo occidental mirando hacia el puerto.",
-            "El otro plato estrella. Probar el Sara Udon, fideos crujientes cubiertos con una espesa salsa de verduras y marisco.",
-            "Botín de viaje. Realizar las últimas compras de recuerdos y snacks japoneses antes de preparar las maletas."
+            "Dejima. Recorrer la antigua isla comercial y sus edificios históricos.",
+            "Sabores de Nagasaki. Probar el castella o el sara udon.",
+            "Paseo por el puerto. Disfrutar de una última tarde en la ciudad."
         ]
     },
     {
         id: "nagasaki",
         day: 20,
-        title: "Sayonara Japón: Vuelta a Casa",
-        location: "Nagasaki - Aeropuerto",
-        story: "Fin de una travesía épica de veinte días recorriendo miles de kilómetros, volcanes, islas sagradas y ciudades históricas. Con la tarjeta de memoria llena de recuerdos y el coche devuelto, toca emprender el vuelo de regreso.",
-        sleep: "En vuelo de regreso a casa.",
+        title: "Nagasaki: Último Día de Ruta",
+        location: "Nagasaki",
+        story: "Tu última jornada de ruta te espera en Nagasaki: saborea con calma tus lugares favoritos, busca algún recuerdo y prepara el regreso. Esta noche sigues en la ciudad; revisa el horario del vuelo para organizar el traslado al aeropuerto.",
+        sleep: "APA Hotel Nagasaki Dejima.",
         missions: [
-            "Misión cumplida. Devolver el coche de alquiler sin rasguños tras haber completado el gran roadtrip.",
-            "Último Ekiben. Comprar una caja bento o unos onigiri en el aeropuerto para despedirse de la gastronomía japonesa.",
-            "Planear la vuelta. Anotar en el móvil qué región de Japón quedará pendiente para la próxima aventura."
+            "Jardín Glover. Visitar sus residencias históricas y vistas del puerto, si aún está pendiente.",
+            "Compras finales. Buscar recuerdos y preparar las maletas con tiempo.",
+            "Cierre del viaje. Elegir una foto y un recuerdo favorito de la ruta por Japón."
         ]
     }
-]
+];
