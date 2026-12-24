@@ -289,7 +289,6 @@ async function renderDashboard() {
     const notice = document.getElementById('dashboardStorageNotice');
     const userEmail = document.getElementById('dashboardUserEmail');
     const notesCount = document.getElementById('dashboardNotesCount');
-    const signOutButton = document.getElementById('signOutButton');
 
     if (daysCount) daysCount.textContent = viajeData.length;
     if (missionsCount) missionsCount.textContent = `${completedMissions} / ${totalMissions}`;
@@ -329,8 +328,6 @@ async function renderDashboard() {
         userEmail.textContent = session.user.email || '';
         userEmail.hidden = !session.user.email;
     }
-
-    if (signOutButton) signOutButton.hidden = false;
 
     let notes;
     try {
@@ -404,31 +401,51 @@ function setDashboardNotice(notice, message) {
     notice.hidden = !message;
 }
 
-function setupDashboardSignOut() {
+function setupGlobalSignOut() {
     const button = document.getElementById('signOutButton');
     if (!button) return;
 
-    button.addEventListener('click', async () => {
-        const client = window.supabaseClient;
-        const notice = document.getElementById('dashboardStorageNotice');
-        if (!client) {
-            setDashboardNotice(notice, getSupabaseSetupMessage());
+    const client = window.supabaseClient;
+    if (!client) return;
+
+    let authEventReceived = false;
+    const updateButton = (session) => {
+        authEventReceived = true;
+        button.hidden = !session;
+    };
+
+    client.auth.onAuthStateChange((_event, session) => {
+        updateButton(session);
+    });
+
+    client.auth.getSession().then(({ data, error }) => {
+        if (error) {
+            console.error('No se pudo comprobar la sesión para el botón de cierre:', error.message);
             return;
         }
+        if (!authEventReceived) updateButton(data.session);
+    }).catch(error => {
+        console.error('No se pudo comprobar la sesión para el botón de cierre:', error);
+    });
 
+    button.addEventListener('click', async () => {
         button.disabled = true;
+        const notice = document.getElementById('dashboardStorageNotice');
         setDashboardNotice(notice, 'Cerrando sesión...');
 
         try {
             const { error } = await client.auth.signOut({ scope: 'local' });
             if (error) {
                 setDashboardNotice(notice, error.message);
+                if (!notice) window.alert(error.message);
                 button.disabled = false;
                 return;
             }
             window.location.replace('index.html');
         } catch (error) {
-            setDashboardNotice(notice, getUnexpectedErrorMessage(error, 'No se pudo cerrar la sesión.'));
+            const message = getUnexpectedErrorMessage(error, 'No se pudo cerrar la sesión.');
+            setDashboardNotice(notice, message);
+            if (!notice) window.alert(message);
             button.disabled = false;
         }
     });
@@ -474,7 +491,7 @@ window.addEventListener('DOMContentLoaded', () => {
     initMomijiRain();
     setupAuthMode();
     setupAccessButton();
-    setupDashboardSignOut();
+    setupGlobalSignOut();
 
     const toggleBtn = document.getElementById('toggleMomiji');
     if (toggleBtn) {
