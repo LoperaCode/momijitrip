@@ -783,6 +783,14 @@ body {
     margin-bottom: 0.4rem;
 }
 
+.budget-flight-price {
+    display: inline-block;
+    margin: 0.15rem 0 0.5rem;
+    color: var(--primary-red);
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.15rem;
+}
+
 .budget-link-detail a,
 .budget-link-placeholder {
     color: var(--primary-red);
@@ -883,6 +891,118 @@ body {
     color: var(--primary-red);
     font-weight: 700;
     text-decoration: none;
+}
+
+.budget-activity-days {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 0.9rem;
+}
+
+.budget-activity-day {
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    background: white;
+}
+
+.budget-activity-day > summary {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.75rem 0.9rem;
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+}
+
+.budget-activity-day > summary::-webkit-details-marker {
+    display: none;
+}
+
+.budget-activity-day > summary::marker {
+    content: "";
+}
+
+.budget-activity-day > summary:focus-visible {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: -3px;
+}
+
+.budget-activity-day > summary > span:first-child {
+    flex: 1;
+}
+
+.budget-activity-count {
+    color: var(--text-muted);
+    font-size: 0.76rem;
+    font-weight: 500;
+}
+
+.budget-activity-day[open] .budget-chevron {
+    transform: rotate(180deg);
+}
+
+.budget-activity-list {
+    padding: 0 0.9rem 0.8rem;
+}
+
+.budget-activity-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.4rem 1rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.budget-activity-row h4 {
+    font-size: 0.86rem;
+    font-weight: 600;
+}
+
+.budget-activity-price {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    white-space: nowrap;
+}
+
+.budget-activity-price strong {
+    color: var(--primary-red);
+    font-size: 0.85rem;
+}
+
+.budget-activity-price > span {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.budget-activity-options,
+.budget-activity-note {
+    grid-column: 1 / -1;
+}
+
+.budget-activity-options {
+    display: grid;
+    gap: 0.35rem;
+}
+
+.budget-activity-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: 7px;
+    background: #FFFDF9;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.budget-activity-note {
+    color: var(--primary-red);
+    font-size: 0.78rem;
 }
 
 .budget-stay-detail {
@@ -1174,5 +1294,14 @@ body {
 
     .budget-stay-detail {
         grid-column: 2 / -1;
+    }
+
+    .budget-activity-row {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+    }
+
+    .budget-activity-row > .budget-activity-price {
+        justify-content: space-between;
     }
 }

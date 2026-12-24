@@ -27,7 +27,7 @@
         <section class="budget-intro">
             <p class="dashboard-eyebrow">PLANIFICACIÓN DEL VIAJE</p>
             <h2>Cada yen, parte de la aventura.</h2>
-            <p>Un espacio para reunir tus estimaciones, gastos y enlaces de reserva. Los importes son manuales; esta página no hace cálculos.</p>
+            <p>Un espacio para reunir tus estimaciones, gastos y enlaces de reserva. El resumen calcula una estimación con los importes anotados; no incluye comidas ni otros transportes no indicados.</p>
         </section>
 
         <section class="budget-summary" aria-label="Resumen del presupuesto">
@@ -35,34 +35,34 @@
                 <summary>
                     <span aria-hidden="true">🎯</span>
                     <span class="budget-summary-copy">
-                        <span>Presupuesto total</span>
-                        <strong>Pendiente</strong>
+                        <span>Precio orientativo por persona</span>
+                        <strong>Desde ~107 €/día</strong>
                     </span>
                     <span class="budget-chevron" aria-hidden="true">⌄</span>
                 </summary>
-                <p class="budget-card-detail">Añade aquí el presupuesto total que hayas calculado.</p>
+                <p class="budget-card-detail">Para 21 días de viaje, incluye vuelo, alojamiento compartido, coche, gasolina y actividades. El total estimado por persona es 2.254–2.278 € con el ferry lento o 2.328–2.352 € con el rápido. La visita del día 20 en Nagasaki es opcional según el horario del vuelo; no incluye comidas ni otros transportes no anotados.</p>
             </details>
             <details class="budget-summary-card">
                 <summary>
                     <span aria-hidden="true">🧾</span>
                     <span class="budget-summary-copy">
-                        <span>Gasto estimado</span>
-                        <strong>Pendiente</strong>
+                        <span>Alojamiento por persona</span>
+                        <strong>439,50 €</strong>
                     </span>
                     <span class="budget-chevron" aria-hidden="true">⌄</span>
                 </summary>
-                <p class="budget-card-detail">Añade aquí el gasto estimado que hayas calculado.</p>
+                <p class="budget-card-detail">Las 20 noches cuestan 879 € en total, repartidos entre dos personas en habitación doble. Hotel Livemax (66 €) se cuenta una sola vez; si ya está pagado, resta 33 € por persona del gasto pendiente.</p>
             </details>
             <details class="budget-summary-card">
                 <summary>
-                    <span aria-hidden="true">💴</span>
+                    <span aria-hidden="true">✈️</span>
                     <span class="budget-summary-copy">
-                        <span>Moneda</span>
-                        <strong>JPY · ¥</strong>
+                        <span>Vuelo por persona</span>
+                        <strong>1.182 €</strong>
                     </span>
                     <span class="budget-chevron" aria-hidden="true">⌄</span>
                 </summary>
-                <p class="budget-card-detail">Introduce los importes en yenes japoneses o cambia la moneda desde el HTML.</p>
+                <p class="budget-card-detail">Ida y vuelta con Lufthansa y ANA para las fechas 17/10/2027–06/11/2027. Precio consultado el 24/12/2026.</p>
             </details>
         </section>
 
@@ -74,8 +74,23 @@
                     <h2>Reservas y alojamientos</h2>
                 </div>
             </div>
-            <p class="budget-reservations-intro">Añade aquí enlaces a hoteles, vuelos, coche de alquiler y otras reservas.</p>
+            <p class="budget-reservations-intro">Consulta aquí vuelos, alojamientos, transporte y actividades del viaje.</p>
             <div class="budget-link-list">
+                <details class="budget-link-card">
+                    <summary>
+                        <span class="budget-link-icon" aria-hidden="true">✈️</span>
+                        <span class="budget-link-copy">
+                            <span class="budget-link-title">Vuelos</span>
+                            <span class="budget-link-subtitle">17/10/2027 – 06/11/2027</span>
+                        </span>
+                        <span class="budget-chevron" aria-hidden="true">⌄</span>
+                    </summary>
+                    <div class="budget-link-detail">
+                        <p>Precio consultado en Google Flights el 24/12/2026 para las fechas indicadas.</p>
+                        <strong class="budget-flight-price">1.182 €</strong>
+                        <p>Aerolíneas: Lufthansa y ANA.</p>
+                    </div>
+                </details>
                 <!-- La lista de alojamientos se mantiene en el array alojamientos de presupuesto.js. -->
                 <details class="budget-link-card">
                     <summary>
@@ -125,27 +140,29 @@
                         <span class="budget-link-icon" aria-hidden="true">🚘</span>
                         <span class="budget-link-copy">
                             <span class="budget-link-title">Alquiler de coche</span>
-                            <span class="budget-link-subtitle">Compañía, fechas y recogida</span>
+                            <span class="budget-link-subtitle">Nissan March · 07/02/2027 – 25/02/2027</span>
                         </span>
                         <span class="budget-chevron" aria-hidden="true">⌄</span>
                     </summary>
                     <div class="budget-link-detail">
-                        <p>Añade los detalles de la reserva y el punto de recogida.</p>
-                        <span class="budget-link-placeholder">Enlace por añadir</span>
+                        <p class="budget-flight-price">698 €</p>
+                        <p>Precio de Nissan Rent-a-Car orientativo en Rentalcars: la web todavía no permite consultar las fechas reales del viaje.</p>
+                        <p><strong>Gasolina estimada: 193–220 €</strong></p>
+                        <p>Para una ruta de 2.800–3.200 km, suponiendo un consumo medio de 16 km/l y gasolina a 180 ¥/l (aprox. 1,10 €/l). Equivale a unos 175–200 litros; el coste real dependerá de la ruta, el consumo y el cambio de moneda.</p>
                     </div>
                 </details>
                 <details class="budget-link-card">
                     <summary>
-                        <span class="budget-link-icon" aria-hidden="true">🎫</span>
+                        <span class="budget-link-icon" aria-hidden="true">🎟️</span>
                         <span class="budget-link-copy">
-                            <span class="budget-link-title">Vuelos y actividades</span>
-                            <span class="budget-link-subtitle">Billetes, entradas y experiencias</span>
+                            <span class="budget-link-title">Tickets y actividades</span>
+                            <span class="budget-link-subtitle">Entradas y experiencias</span>
                         </span>
                         <span class="budget-chevron" aria-hidden="true">⌄</span>
                     </summary>
                     <div class="budget-link-detail">
-                        <p>Guarda aquí el nombre de la reserva o actividad.</p>
-                        <span class="budget-link-placeholder">Enlace por añadir</span>
+                        <p>Entradas de adulto a precios orientativos; pueden cambiar antes del viaje. Las opciones gratuitas no se muestran.</p>
+                        <div class="budget-activity-days" id="budgetActivityGroups"></div>
                     </div>
                 </details>
             </div>

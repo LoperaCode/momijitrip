@@ -194,3 +194,134 @@ document.querySelectorAll('.budget-stay-list[data-stay-start][data-stay-end]').f
 
     group.replaceChildren(...groupStays.map(createStayRow));
 });
+
+const actividadesPagadas = [
+    { grupo: 'Días 1 y 19 · Nagasaki', orden: 1, nombre: 'Glover Garden', yen: '¥620', euro: '~3,80 €' },
+    { grupo: 'Días 1 y 19 · Nagasaki', orden: 1, nombre: 'Dejima (isla histórica)', yen: '¥520', euro: '~3,20 €' },
+    { grupo: 'Días 1 y 19 · Nagasaki', orden: 1, nombre: 'Teleférico del monte Inasa (ida y vuelta)', yen: '¥1.250', euro: '~7,70 €' },
+    { grupo: 'Día 2 · Kumamoto', orden: 2, nombre: 'Castillo de Kumamoto', yen: '¥800', euro: '~4,90 €' },
+    { grupo: 'Día 3 · Kagoshima', orden: 3, nombre: 'Jardín Sengan-en y Museo Shoko Shuseikan', yen: '¥1.600', euro: '~9,85 €' },
+    { grupo: 'Día 4 · Kagoshima', orden: 4, nombre: 'Museo al Aire Libre de Kirishima', yen: '¥320–¥500', euro: '~2,00–3,00 €' },
+    {
+        grupo: 'Día 5 · Yakushima',
+        orden: 5,
+        nombre: 'Ferry Kagoshima–Yakushima (ida y vuelta)',
+        nota: 'Son alternativas: elige el ferry rápido o el lento; no sumes ambos precios.',
+        opciones: [
+            { nombre: 'Rápido Toppy/Rocket', yen: '~¥24.500', euro: '~150 €' },
+            { nombre: 'Lento Ferry Yakushima 2 (solo pasajero)', yen: '~¥12.400', euro: '~76 €' }
+        ]
+    },
+    { grupo: 'Día 5 · Yakushima', orden: 5, nombre: 'Shiratani Unsuikyo', yen: '¥500–¥1.000', euro: '~3,00–6,00 €' },
+    { grupo: 'Día 6 · Beppu', orden: 6, nombre: 'Teleférico de Beppu (ida y vuelta)', yen: '¥1.800', euro: '~11,10 €' },
+    { grupo: 'Día 7 · Beppu', orden: 7, nombre: 'Pase combinado de los siete infiernos (Jigoku Meguri)', yen: '¥2.200–¥2.400', euro: '~14,00–15,00 €' },
+    { grupo: 'Día 8 · Matsuyama', orden: 8, nombre: 'Baño en Dogo Onsen Honkan', yen: '¥700–¥1.500', euro: '~4,30–9,20 €' },
+    { grupo: 'Día 8 · Matsuyama', orden: 8, nombre: 'Castillo de Matsuyama (torre principal)', yen: '¥520', euro: '~3,20 €' },
+    { grupo: 'Día 8 · Matsuyama', orden: 8, nombre: 'Teleférico o telesilla del castillo (ida y vuelta)', yen: '¥520', euro: '~3,20 €' },
+    { grupo: 'Día 9 · Kochi', orden: 9, nombre: 'Castillo de Kochi', yen: '¥500', euro: '~3,10 €' },
+    { grupo: 'Día 10 · Tokushima', orden: 10, nombre: 'Museo Awa Odori', yen: '¥500', euro: '~3,10 €' },
+    { grupo: 'Día 11 · Valle de Iya', orden: 11, nombre: 'Puente de lianas Kazurabashi', yen: '¥550', euro: '~3,40 €' },
+    { grupo: 'Día 12 · Kioto', orden: 12, nombre: 'Mirador de la Torre de Kioto', yen: '¥900', euro: '~5,55 €' },
+    { grupo: 'Día 13 · Kioto', orden: 13, nombre: 'Templo Kiyomizudera', yen: '¥500', euro: '~3,10 €' },
+    { grupo: 'Día 14 · Nagoya', orden: 14, nombre: 'Castillo de Nagoya', yen: '¥1.000', euro: '~6,15 €' },
+    { grupo: 'Día 15 · Tottori', orden: 15, nombre: 'Museo de la Arena (Sand Museum)', yen: '¥800', euro: '~4,90 €' },
+    { grupo: 'Día 16 · Kitakyushu', orden: 16, nombre: 'Castillo de Kokura (tarifa para visitantes no residentes)', yen: '¥500', euro: '~3,10 €' },
+    { grupo: 'Día 17 · Fukuoka', orden: 17, nombre: 'Mirador de la Torre de Fukuoka', yen: '¥1.000', euro: '~6,15 €' },
+    { grupo: 'Día 18 · Fukuoka', orden: 18, nombre: 'Galería Asia del Museo de Arte Asiático de Fukuoka', yen: '¥200', euro: '~1,25 €' },
+    { grupo: 'Día 20 · Nagasaki (opcional, si hay tiempo)', orden: 20, nombre: 'Museo de la Bomba Atómica de Nagasaki', yen: '¥200', euro: '~1,25 €' }
+];
+
+function createActivityPrice(yen, euro) {
+    const price = document.createElement('div');
+    price.className = 'budget-activity-price';
+
+    const yenAmount = document.createElement('strong');
+    yenAmount.textContent = yen;
+
+    const euroAmount = document.createElement('span');
+    euroAmount.textContent = euro;
+
+    price.append(yenAmount, euroAmount);
+    return price;
+}
+
+function createActivityRow(activity) {
+    const row = document.createElement('article');
+    row.className = 'budget-activity-row';
+
+    const name = document.createElement('h4');
+    name.textContent = activity.nombre;
+    row.appendChild(name);
+
+    if (activity.opciones) {
+        const options = document.createElement('div');
+        options.className = 'budget-activity-options';
+
+        activity.opciones.forEach(option => {
+            const optionRow = document.createElement('div');
+            optionRow.className = 'budget-activity-option';
+
+            const optionName = document.createElement('span');
+            optionName.textContent = option.nombre;
+
+            optionRow.append(optionName, createActivityPrice(option.yen, option.euro));
+            options.appendChild(optionRow);
+        });
+
+        row.appendChild(options);
+
+        const note = document.createElement('p');
+        note.className = 'budget-activity-note';
+        note.textContent = activity.nota;
+        row.appendChild(note);
+        return row;
+    }
+
+    row.appendChild(createActivityPrice(activity.yen, activity.euro));
+    return row;
+}
+
+function renderPaidActivities() {
+    const container = document.getElementById('budgetActivityGroups');
+    if (!container) return;
+
+    const groups = new Map();
+    actividadesPagadas.forEach(activity => {
+        if (!groups.has(activity.grupo)) {
+            groups.set(activity.grupo, { orden: activity.orden, actividades: [] });
+        }
+        groups.get(activity.grupo).actividades.push(activity);
+    });
+
+    const groupElements = [...groups.entries()]
+        .sort(([, first], [, second]) => first.orden - second.orden)
+        .map(([title, group]) => {
+            const details = document.createElement('details');
+            details.className = 'budget-activity-day';
+
+            const summary = document.createElement('summary');
+            const label = document.createElement('span');
+            label.textContent = title;
+
+            const count = document.createElement('span');
+            count.className = 'budget-activity-count';
+            count.textContent = `${group.actividades.length} ${group.actividades.length === 1 ? 'actividad' : 'actividades'}`;
+
+            const chevron = document.createElement('span');
+            chevron.className = 'budget-chevron';
+            chevron.setAttribute('aria-hidden', 'true');
+            chevron.textContent = '⌄';
+            summary.append(label, count, chevron);
+
+            const list = document.createElement('div');
+            list.className = 'budget-activity-list';
+            list.append(...group.actividades.map(createActivityRow));
+
+            details.append(summary, list);
+            return details;
+        });
+
+    container.replaceChildren(...groupElements);
+}
+
+renderPaidActivities();
